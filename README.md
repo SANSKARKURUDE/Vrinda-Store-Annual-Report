@@ -35,7 +35,7 @@ The primary aim is to analyze the store’s performance across various dimension
    - Ensured quick access to important metrics at a glance.
 
 ## Dashboard
-![Vrinda Store Annual Report]()
+![Vrinda Store Annual Report](https://github.com/SANSKARKURUDE/Vrinda-Store-Annual-Report/blob/main/Vrinda%20Store%20Annual%20Report.png)
 
 *(Replace the link above with your actual screenshot path in the repo)*
 
